@@ -1,7 +1,7 @@
-/* Vizin — funções comuns do site | Versão v2.7 (2026-11-27)
+/* Vizin — funções comuns do site | Versão v2.8 (2026-11-27)
    Histórico: v1.x criação e ajustes visuais (menu, faixa de título, rodapé institucional). v2.0 a v2.5 novas páginas e dados. v2.6 páginas Pesquisa de campo e Benchmark; rodapé por tipo de página. v2.7 site reduzido às páginas Diagnóstico local, Pesquisa de campo, Benchmark e Cenário; início reescrito. */
 "use strict";
-const VERSAO = "v2.7";
+const VERSAO = "v2.8";
 const PAGINAS = [
   ["index", "Início"], ["diagnostico", "Diagnóstico local"], ["campo", "Pesquisa de campo"], ["benchmark", "Benchmark"], ["cenario", "Cenário"],
 ];
@@ -34,9 +34,16 @@ function montarTopo(atual) {
     campo: "Esta página traz dados agregados dos formulários aplicados pelo grupo, sem respostas individuais. As amostras são pequenas e não representam toda a cidade.",
     benchmark: "Esta página reúne informações públicas sobre empresas e iniciativas, com a fonte de cada caso. É um estudo do grupo, e não uma avaliação oficial dessas empresas.",
   };
+  const DATAS = {
+    index: "Página elaborada em 04/11/2026 e atualizada em 27/11/2026.",
+    diagnostico: "Página elaborada em 05/11/2026, com consultas ao Google Maps feitas nessa data.",
+    campo: "Página elaborada em 27/11/2026.",
+    benchmark: "Relatório de benchmarking elaborado em agosto de 2026 e publicado nesta página em 27/11/2026.",
+    cenario: "Página elaborada em 04/11/2026 e atualizada em 27/11/2026.",
+  };
   const textoRodape = TEXTO_RODAPE[atual] || "Esta plataforma reúne dados públicos, a pesquisa de campo e os estudos do grupo Vizin. As amostras são pequenas e os resultados são sinais iniciais, e não medem toda a demanda do mercado.";
   document.getElementById("rodape").innerHTML =
-    `<footer class="rodape"><div class="wrap"><p>${textoRodape}</p>` +
+    `<footer class="rodape"><div class="wrap"><p>${textoRodape}</p>${DATAS[atual] ? `<p class="datas"><strong>${DATAS[atual]}</strong></p>` : ""}` +
     `<div class="rodape-inst"><img src="assets/brasao-unemat.png" alt="Brasão da UNEMAT" height="64"><div>` +
     `<p>Equipe: Bruno Duda Dantas Matos, Kamilly Vitória Oliveira Araujo, Lukas Ramos Rezende e Victor Hugo Borsato Xavier.</p>` +
     `<p>Projeto desenvolvido no âmbito da pós-graduação em Gestão e Inovação da UNEMAT. Trabalho acadêmico de estudantes, e não um site oficial da universidade.</p></div></div></div></footer>`;
