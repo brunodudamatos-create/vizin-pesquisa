@@ -1,20 +1,20 @@
 <!doctype html>
-<!-- Vizin — Cenário multiagente | Versão v1.9 (2026-11-05) | Histórico: v1.3 criação (material de Victor Hugo Borsato Xavier). v1.9 novo título e texto de abertura. -->
+<!-- Vizin — Cenário | Versão v2.6 (2026-11-27) | Histórico: v1.3 criação (material de Victor Hugo Borsato Xavier). v1.9 novo título e texto de abertura. v2.6 texto sem referência à ferramenta e sem o nome da orientadora. -->
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cenário multiagente · Vizin pesquisa</title>
+<title>Cenário · Vizin pesquisa</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body data-pagina="cenario">
 <div id="topo"></div>
 <main><div class="wrap" style="max-width:860px">
-  <h1>Cenário multiagente: simulação qualitativa de reações ao Vizin</h1>
+  <h1>Cenário: simulação qualitativa de reações ao Vizin</h1>
   <p class="lead">Trilha qualitativa complementar, na qual doze personagens fictícios interagem numa rede social simulada e reagem a eventos definidos pelo grupo. Ela não produz estimativas de mercado: seu papel é levantar hipóteses e perguntas para o piloto.</p>
 
   <div class="nota"><strong>Natureza e autoria</strong>
-    Simulação desenvolvida por <b>Victor Hugo Borsato Xavier</b> com o MiroFish Lite, uma versão simplificada inspirada no MiroFish e gerada com apoio de IA. Personagens e falas são fictícios. Os eventos de cada rodada foram escolhidos pelo grupo, então o relatório mostra como os personagens reagem a essas hipóteses, e não o que vai acontecer.</div>
+    Simulação desenvolvida por <b>Victor Hugo Borsato Xavier</b>. Personagens e falas são fictícios. Os eventos de cada rodada foram escolhidos pelo grupo, então o relatório mostra como os personagens reagem a essas hipóteses, e não o que vai acontecer.</div>
 
   <div id="conteudo"><div class="vazio">Carregando…</div></div>
 </div></main>
@@ -32,7 +32,7 @@
   const p = d.parametros;
   let h = "";
   h += `<h2>A pergunta</h2><div class="card"><p style="margin:0"><b>${esc(d.pergunta)}</b></p>` +
-       `<p style="margin:8px 0 0;color:var(--muted);font-size:.9rem">${p.agentes} personagens · ${p.rodadas_executadas} rodadas executadas (de ${p.rodadas_planejadas} planejadas) · ferramenta: ${esc(d.ferramenta)}</p></div>`;
+       `<p style="margin:8px 0 0;color:var(--muted);font-size:.9rem">${p.agentes} personagens · ${p.rodadas_executadas} rodadas executadas (de ${p.rodadas_planejadas} planejadas)</p></div>`;
 
   h += `<h2>Como ler</h2><div class="card"><ul style="margin:0;padding-left:20px">${d.como_ler.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
 
@@ -50,7 +50,7 @@
       r.posts.map((x) => `<div class="post"><div class="quem">${esc(x.autor)} · ${x.tipo === "reply" ? "resposta" : "post"}</div><p>${esc(x.texto)}</p></div>`).join("") + `</details>`;
   });
 
-  h += `<h2>${esc(d.relatorio.titulo)}</h2><p style="color:var(--muted);font-size:.9rem">Relatório gerado pela própria ferramenta. Leia a seção 8 (limitações) primeiro.</p>`;
+  h += `<h2>${esc(d.relatorio.titulo)}</h2><p style="color:var(--muted);font-size:.9rem">Relatório de síntese da simulação. Leia a seção 8 (limitações) primeiro.</p>`;
   d.relatorio.secoes.forEach((s, i) => {
     h += `<details class="rel"${i === 0 || i === d.relatorio.secoes.length - 1 ? " open" : ""}><summary>${esc(s.titulo)}</summary>` +
       s.paragrafos.map((t) => `<p>${esc(t)}</p>`).join("") + `</details>`;

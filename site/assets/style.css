@@ -170,3 +170,12 @@ nav.menu a { padding: 6px 9px; font-size: .9rem; }
 /* v1.9: nota de leitura (neutra, no lugar do aviso amarelo) */
 .nota { background: var(--brand-soft); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: var(--radius); padding: 14px 16px; margin: 18px 0; }
 .nota strong { display: block; margin-bottom: 2px; }
+
+/* v2.6 — páginas Benchmark e Pesquisa de campo */
+.benchmark h2 { margin-top: 34px; }
+.benchmark h3 { margin: 20px 0 6px; }
+.benchmark ul, .benchmark ol { padding-left: 22px; }
+.benchmark li { margin-bottom: 4px; }
+.benchmark a { word-break: break-all; }
+.benchmark .tabela-rolavel { margin: 12px 0; }
+.benchmark th, .benchmark td { text-align: left; vertical-align: top; }
