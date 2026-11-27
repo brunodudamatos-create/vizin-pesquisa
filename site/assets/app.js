@@ -1,7 +1,7 @@
-/* Vizin — funções comuns do site | Versão v2.8 (2026-11-27)
-   Histórico: v1.x criação e ajustes visuais (menu, faixa de título, rodapé institucional). v2.0 a v2.5 novas páginas e dados. v2.6 páginas Pesquisa de campo e Benchmark; rodapé por tipo de página. v2.7 site reduzido às páginas Diagnóstico local, Pesquisa de campo, Benchmark e Cenário; início reescrito. */
+/* Vizin — funções comuns do site | Versão v2.9 (2026-11-27)
+   Histórico: v2.9 rodapé da Pesquisa de campo com o período de coleta. v2.8 data de elaboração no rodapé de cada página. v1.x criação e ajustes visuais (menu, faixa de título, rodapé institucional). v2.0 a v2.5 novas páginas e dados. v2.6 páginas Pesquisa de campo e Benchmark; rodapé por tipo de página. v2.7 site reduzido às páginas Diagnóstico local, Pesquisa de campo, Benchmark e Cenário; início reescrito. */
 "use strict";
-const VERSAO = "v2.8";
+const VERSAO = "v2.9";
 const PAGINAS = [
   ["index", "Início"], ["diagnostico", "Diagnóstico local"], ["campo", "Pesquisa de campo"], ["benchmark", "Benchmark"], ["cenario", "Cenário"],
 ];
@@ -37,7 +37,7 @@ function montarTopo(atual) {
   const DATAS = {
     index: "Página elaborada em 04/11/2026 e atualizada em 27/11/2026.",
     diagnostico: "Página elaborada em 05/11/2026, com consultas ao Google Maps feitas nessa data.",
-    campo: "Página elaborada em 27/11/2026.",
+    campo: "Página elaborada em 27/11/2026, com respostas coletadas de 20 a 25/11/2026.",
     benchmark: "Relatório de benchmarking elaborado em agosto de 2026 e publicado nesta página em 27/11/2026.",
     cenario: "Página elaborada em 04/11/2026 e atualizada em 27/11/2026.",
   };
