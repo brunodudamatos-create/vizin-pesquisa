@@ -138,7 +138,7 @@
       `<p style="color:var(--muted);font-size:.9rem">Os prompts da ficha neutra estão em <code>simulacao_claude_neutro/prompts/</code> e as respostas na página <a href="transcricoes.html">Entrevistas</a>. Registro do modelo: nos dados do Claude em ficha neutra, o identificador exato do modelo não foi retornado pela ferramenta (apenas o apelido “sonnet”).</p>`;
   }
 
-  h += `<h2>Reprodução</h2><p>Para repetir a comparação: o texto exato dos prompts está em <code>simulacao_claude/prompts/</code>, o programa em <code>simulacao/simular.py</code> e os dados brutos em <code>resultados/respostas_brutas.jsonl</code>, todos no <a href="${REPO}">repositório do projeto</a>.</p>`;
+  h += `<h2>Reprodução</h2><p>Para repetir a comparação: o texto exato dos prompts está em <code>simulacao_claude/prompts/</code>, o programa em <code>simulacao/simular.py</code> e os dados brutos em <code>resultados/respostas_brutas.jsonl</code>.</p>`;
 
   el.innerHTML = h;
   const cont = document.getElementById("perguntas");

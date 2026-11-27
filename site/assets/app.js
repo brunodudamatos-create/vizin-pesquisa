@@ -1,8 +1,7 @@
 /* Vizin — funções comuns do site | Versão v2.6 (2026-11-27)
-   Histórico: v1.2 criação. v1.3 página Cenário multiagente, créditos da equipe no rodapé. v1.4 página Claude × Gemini. v1.5 versão do site. v1.6 brasão da UNEMAT, aviso institucional no rodapé e faixa de título nas páginas internas. v1.7 versão do site. v1.8 nova ordem do menu (segue a lógica do método). v1.9 versão do site. v2.0 página Diagnóstico local no menu e versão do site. v2.1 versão do site. v2.2 versão do site. v2.3 novo texto do rodapé. v2.4 rodapé sem a versão do site e sem o parêntese do nome do Victor (a versão fica só no repositório). v2.5 página MVP no menu. v2.6 páginas Pesquisa de campo e Benchmark; rodapé adequado ao tipo de página; Cenário sem referência à ferramenta. */
+   Histórico: v1.2 criação. v1.3 página Cenário multiagente, créditos da equipe no rodapé. v1.4 página Claude × Gemini. v1.5 versão do site. v1.6 brasão da UNEMAT, aviso institucional no rodapé e faixa de título nas páginas internas. v1.7 versão do site. v1.8 nova ordem do menu (segue a lógica do método). v1.9 versão do site. v2.0 página Diagnóstico local no menu e versão do site. v2.1 versão do site. v2.2 versão do site. v2.3 novo texto do rodapé. v2.4 rodapé sem a versão do site e sem o parêntese do nome do Victor (a versão fica só no repositório). v2.5 página MVP no menu. v2.6 sem link do GitHub no rodapé; páginas Pesquisa de campo e Benchmark; rodapé adequado ao tipo de página; Cenário sem referência à ferramenta. */
 "use strict";
 const VERSAO = "v2.6";
-const REPO = "https://github.com/brunodudamatos-create/vizin-pesquisa";
 const PAGINAS = [
   ["index", "Início"], ["metodologia", "Metodologia"], ["personas", "Personas"], ["transcricoes", "Entrevistas"],
   ["cenario", "Cenário"], ["diagnostico", "Diagnóstico local"], ["campo", "Pesquisa de campo"], ["benchmark", "Benchmark"], ["resultados", "Resultados"], ["modelos", "Claude × Gemini"], ["comparar", "Sintético × Real"], ["mvp", "MVP"],
@@ -53,8 +52,7 @@ function montarTopo(atual) {
     `<footer class="rodape"><div class="wrap"><p>${textoRodape}</p>` +
     `<div class="rodape-inst"><img src="assets/brasao-unemat.png" alt="Brasão da UNEMAT" height="64"><div>` +
     `<p>Equipe: Bruno Duda Dantas Matos, Kamilly Vitória Oliveira Araujo, Lukas Ramos Rezende e Victor Hugo Borsato Xavier.</p>` +
-    `<p>Projeto desenvolvido no âmbito da pós-graduação em Gestão e Inovação da UNEMAT. Trabalho acadêmico de estudantes, e não um site oficial da universidade.</p>` +
-    `<p><a href="${REPO}">Código e dados no GitHub</a></p></div></div></div></footer>`;
+    `<p>Projeto desenvolvido no âmbito da pós-graduação em Gestão e Inovação da UNEMAT. Trabalho acadêmico de estudantes, e não um site oficial da universidade.</p></div></div></div></footer>`;
 }
 
 /* Barras horizontais. linhas = [{rot, s, r}] em porcentagem (0-100). */

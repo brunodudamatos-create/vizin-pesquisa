@@ -38,7 +38,7 @@
       <p style="margin:0"><b>Meta para seguir:</b> ${r.meta ? esc(r.meta) : vazio}</p></section>`).join("");
   h += `<h2>2. Tração real do piloto</h2><p>${esc(d.tracao.nota)}${d.tracao.periodo ? ` Período: ${esc(d.tracao.periodo)}.` : ""}</p><div class="grade">` +
     d.tracao.indicadores.map((i) => `<div class="card"><div class="kpi">${i.valor === null || i.valor === undefined ? "–" : esc(String(i.valor).replace(".", ","))}<small>${esc(i.rotulo)}${i.valor === null || i.valor === undefined ? " · a preencher" : ""}</small></div></div>`).join("") + `</div>`;
-  h += `<h2>3. Como atualizar</h2><p>Os números e as metas ficam no arquivo <code>dados/mvp.json</code> do <a href="${REPO}">repositório</a>. A data de cada alteração fica no histórico do Git, o que mostra à banca que as metas foram definidas antes dos resultados.</p>`;
+  h += `<h2>3. Como atualizar</h2><p>Os números e as metas ficam no arquivo <code>dados/mvp.json</code> do projeto. A data de cada alteração fica no histórico do Git, o que mostra à banca que as metas foram definidas antes dos resultados.</p>`;
   el.innerHTML = h;
 })();
 </script>
