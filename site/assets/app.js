@@ -1,10 +1,9 @@
-/* Vizin — funções comuns do site | Versão v2.6 (2026-11-27)
-   Histórico: v1.2 criação. v1.3 página Cenário multiagente, créditos da equipe no rodapé. v1.4 página Claude × Gemini. v1.5 versão do site. v1.6 brasão da UNEMAT, aviso institucional no rodapé e faixa de título nas páginas internas. v1.7 versão do site. v1.8 nova ordem do menu (segue a lógica do método). v1.9 versão do site. v2.0 página Diagnóstico local no menu e versão do site. v2.1 versão do site. v2.2 versão do site. v2.3 novo texto do rodapé. v2.4 rodapé sem a versão do site e sem o parêntese do nome do Victor (a versão fica só no repositório). v2.5 página MVP no menu. v2.6 sem link do GitHub no rodapé; páginas Pesquisa de campo e Benchmark; rodapé adequado ao tipo de página; Cenário sem referência à ferramenta. */
+/* Vizin — funções comuns do site | Versão v2.7 (2026-11-27)
+   Histórico: v1.x criação e ajustes visuais (menu, faixa de título, rodapé institucional). v2.0 a v2.5 novas páginas e dados. v2.6 páginas Pesquisa de campo e Benchmark; rodapé por tipo de página. v2.7 site reduzido às páginas Diagnóstico local, Pesquisa de campo, Benchmark e Cenário; início reescrito. */
 "use strict";
-const VERSAO = "v2.6";
+const VERSAO = "v2.7";
 const PAGINAS = [
-  ["index", "Início"], ["metodologia", "Metodologia"], ["personas", "Personas"], ["transcricoes", "Entrevistas"],
-  ["cenario", "Cenário"], ["diagnostico", "Diagnóstico local"], ["campo", "Pesquisa de campo"], ["benchmark", "Benchmark"], ["resultados", "Resultados"], ["modelos", "Claude × Gemini"], ["comparar", "Sintético × Real"], ["mvp", "MVP"],
+  ["index", "Início"], ["diagnostico", "Diagnóstico local"], ["campo", "Pesquisa de campo"], ["benchmark", "Benchmark"], ["cenario", "Cenário"],
 ];
 
 function esc(s) {
@@ -24,18 +23,6 @@ async function pegaTexto(url) {
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
   return r.text();
 }
-async function pegaJSONL(url) {
-  return (await pegaTexto(url)).split("\n").filter((l) => l.trim()).map((l) => JSON.parse(l));
-}
-async function manifest() {
-  try { return await pegaJSON("data/manifest.json"); } catch (e) { return { origens: [] }; }
-}
-const NOME_ORIGEM = {
-  "claude-isolado": "Claude (sessões isoladas)", gemini: "Gemini (servidor)", anthropic: "Claude via API",
-  "claude-isolado-neutro": "Claude, ficha neutra (controle)", "gemini-neutro": "Gemini, ficha neutra (controle)",
-};
-function nomeOrigem(o) { return NOME_ORIGEM[o] || o; }
-
 function montarTopo(atual) {
   const menu = PAGINAS.map(([id, nome]) =>
     `<a href="${id}.html"${id === atual ? ' aria-current="page"' : ""}>${esc(nome)}</a>`).join("");
@@ -47,7 +34,7 @@ function montarTopo(atual) {
     campo: "Esta página traz dados agregados dos formulários aplicados pelo grupo, sem respostas individuais. As amostras são pequenas e não representam toda a cidade.",
     benchmark: "Esta página reúne informações públicas sobre empresas e iniciativas, com a fonte de cada caso. É um estudo do grupo, e não uma avaliação oficial dessas empresas.",
   };
-  const textoRodape = TEXTO_RODAPE[atual] || "Parte dos dados desta plataforma é <strong>simulada</strong>: foi gerada por ferramentas de IA guiadas, que simulam respostas de formulário a partir de personas fictícias. É uma ferramenta adicional, para analisar em conjunto com os formulários aplicados a lojistas e consumidores, e não mede a demanda real do mercado.";
+  const textoRodape = TEXTO_RODAPE[atual] || "Esta plataforma reúne dados públicos, a pesquisa de campo e os estudos do grupo Vizin. As amostras são pequenas e os resultados são sinais iniciais, e não medem toda a demanda do mercado.";
   document.getElementById("rodape").innerHTML =
     `<footer class="rodape"><div class="wrap"><p>${textoRodape}</p>` +
     `<div class="rodape-inst"><img src="assets/brasao-unemat.png" alt="Brasão da UNEMAT" height="64"><div>` +
@@ -62,11 +49,6 @@ function barras(el, linhas, temReal) {
     `<div class="trilho${temReal ? " duplo" : ""}"><i class="s" style="width:${Math.max(0, Math.min(100, l.s))}%"></i>` +
     `${temReal ? `<i class="r" style="width:${Math.max(0, Math.min(100, l.r))}%"></i>` : ""}</div>` +
     `<div class="pct">${fmt(l.s)}${temReal ? ` · ${fmt(l.r)}` : ""}</div></div>`).join("");
-}
-
-function opcaoTexto(pergunta, cod) {
-  const o = pergunta.opcoes.find((x) => x.cod === cod);
-  return o ? o.texto : cod;
 }
 
 /* Faixa de título das páginas internas (a Início já tem a sua). Move o h1 e o .lead para uma faixa azul-marinho. */

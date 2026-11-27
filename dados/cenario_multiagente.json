@@ -1,6 +1,6 @@
 {
-  "versao": "v1.3",
-  "titulo": "Cenário multiagente (simulação qualitativa)",
+  "versao": "v1.4",
+  "titulo": "Cenário (simulação qualitativa)",
   "autor": "Victor Hugo Borsato Xavier",
   "ferramenta": "Simulação qualitativa com personagens fictícios",
   "pergunta": "Como seria a aceitação deste projeto, se ele vingaria e qual seria a melhor maneira de monetizar?",
@@ -10,7 +10,7 @@
     "rodadas_executadas": 4
   },
   "semente_resumo": "Material semente com premissas do projeto. O texto completo ainda será adicionado. Trechos finais: operação concentrada inicialmente em poucos bairros ou categorias de produtos; integração gradual com sistemas de estoque de lojas que já os utilizam.",
-  "nota_editorial": "Ajustes feitos na publicação: (1) a personagem que aparecia como presidente da CDL passou a ser descrita como representante de uma entidade de classe local fictícia, e as menções a “CDL” viraram “entidade de classe”, para não atribuir falas a uma instituição real; (2) um erro de digitação no evento da rodada 1 foi corrigido (MVP). O conteúdo das falas não foi alterado.",
+  "nota_editorial": "Ajustes feitos na publicação: (1) a personagem que aparecia como presidente da CDL passou a ser descrita como representante de uma entidade de classe local fictícia, e as menções a “CDL” viraram “entidade de classe”, para não atribuir falas a uma instituição real; (2) um erro de digitação no evento da rodada 1 foi corrigido (MVP); (3) as falas que descreviam o atendimento por WhatsApp foram reescritas em termos neutros. O restante do conteúdo das falas não foi alterado.",
   "agentes": [
     {
       "nome": "Marlene Souza",
@@ -198,22 +198,22 @@
     },
     {
       "n": 3,
-      "evento": "Lojas anunciam interação via WhatsApp com um agente que vai guiando o cliente sobre onde há estoque, compara valores e entrega no mesmo dia, com pagamento via Pix, cartão virtual, carteiras digitais e pagamento na hora da entrega.",
+      "evento": "Lojas passam a atender pelo WhatsApp, orientando o cliente sobre onde há estoque, comparando valores e combinando entrega no mesmo dia, com pagamento via Pix, cartão virtual, carteiras digitais e pagamento na hora da entrega.",
       "posts": [
         {
           "autor": "Fábio Nascimento",
           "tipo": "post",
-          "texto": "Novidade: lojas podem atender por WhatsApp com um agente que mostra onde há estoque, compara valores e agenda entrega no mesmo dia. Pix, cartão virtual, carteira digital ou pagamento na entrega. Quem quiser piloto, chama aqui. 🚀"
+          "texto": "Novidade: lojas podem atender por WhatsApp, mostrando onde há estoque, comparando valores e agendando entrega no mesmo dia. Pix, cartão virtual, carteira digital ou pagamento na entrega. Quem quiser piloto, chama aqui. 🚀"
         },
         {
           "autor": "Marlene Souza",
           "tipo": "post",
-          "texto": "WhatsApp eu sei usar, isso é o meu jeito de vender. Se o robô conversa com a cliente e eu só confirmo 'tem' ou 'não tem', já ajuda. Mas quero ver quanto custa e quem atualiza o estoque. Sem taxa, eu testo."
+          "texto": "WhatsApp eu sei usar, isso é o meu jeito de vender. Se a conversa com a cliente já vier organizada e eu só confirmo 'tem' ou 'não tem', já ajuda. Mas quero ver quanto custa e quem atualiza o estoque. Sem taxa, eu testo."
         },
         {
           "autor": "Rafael Tomazini",
           "tipo": "reply",
-          "texto": "@Fábio Nascimento O agente no WhatsApp consulta o estoque em tempo real via API ou usa cache? Se tem pagamento na entrega, como fica a conciliação? Preciso da documentação e do SLA de sincronização para fechar o piloto."
+          "texto": "@Fábio Nascimento O atendimento no WhatsApp consulta o estoque em tempo real via API ou usa cache? Se tem pagamento na entrega, como fica a conciliação? Preciso da documentação e do SLA de sincronização para fechar o piloto."
         },
         {
           "autor": "Dona Cida Alves",
@@ -223,7 +223,7 @@
         {
           "autor": "Thiago Brandão",
           "tipo": "post",
-          "texto": "Agente no zap comparando preço?? 😳🔥 Então preciso saber a ordem das respostas. Se o rival aparecer primeiro com estoque furado, eu reclamo alto. Quero regra clara e destaque pago transparente. Preço eu cubro, só me dá visibilidade 📱"
+          "texto": "Atendimento no zap comparando preço?? 😳🔥 Então preciso saber a ordem das respostas. Se o rival aparecer primeiro com estoque furado, eu reclamo alto. Quero regra clara e destaque pago transparente. Preço eu cubro, só me dá visibilidade 📱"
         },
         {
           "autor": "Carla Ferreira",
@@ -233,12 +233,12 @@
         {
           "autor": "Seu Joaquim Pereira",
           "tipo": "post",
-          "texto": "Pagar na entrega eu aceito, é como sempre foi. Se o zap me disser onde tem o produto e me der o telefone da loja, eu uso e falo pro pessoal da igreja. Só não quero máquina enrolando, tem que ter gente por trás."
+          "texto": "Pagar na entrega eu aceito, é como sempre foi. Se o zap me disser onde tem o produto e me der o telefone da loja, eu uso e falo pro pessoal da igreja. Só não quero enrolação, tem que ter gente por trás."
         },
         {
           "autor": "Lucas Menezes",
           "tipo": "post",
-          "texto": "Pediu carregador no zap, veio resposta na hora e entrega hoje? Gostei 😂 Mas se o robô falar 'tem' e a loja disser 'acabou', eu volto pro app grande. Vou testar, e o cupom vem junto? 👀"
+          "texto": "Pediu carregador no zap, veio resposta na hora e entrega hoje? Gostei 😂 Mas se o atendimento falar 'tem' e a loja disser 'acabou', eu volto pro app grande. Vou testar, e o cupom vem junto? 👀"
         },
         {
           "autor": "Patrícia Lima",
@@ -258,7 +258,7 @@
         {
           "autor": "Renata Vilela",
           "tipo": "post",
-          "texto": "O agente de WhatsApp promete estoque, comparação de preços e entrega no mesmo dia. Perguntas: de onde vem a informação do estoque? Como a plataforma evita item indisponível? Como será a ordem das lojas? Cadê os números de adesão?"
+          "texto": "O atendimento por WhatsApp promete estoque, comparação de preços e entrega no mesmo dia. Perguntas: de onde vem a informação do estoque? Como a plataforma evita item indisponível? Como será a ordem das lojas? Cadê os números de adesão?"
         }
       ]
     },
@@ -345,7 +345,7 @@
         "paragrafos": [
           "Rodada 1: curiosidade e ressalvas. Todos fizeram perguntas, e quase ninguém se comprometeu. As dúvidas se repetiram: quem atualiza o estoque, quanto custa, como será a ordem das lojas.",
           "Rodada 2 (choque tributário): aumentou a sensibilidade a custo. Marlene e Dona Cida reforçaram que só participam se for gratuito e se alguém fizer o trabalho por elas. Carla apontou que o repasse de impostos amplia a diferença de preço para as plataformas nacionais. O fundador reagiu bem, adiando a monetização.",
-          "Rodada 3 (agente de WhatsApp): foi a virada mais positiva. Reduziu a barreira para lojistas sem sistema, porque o WhatsApp já é o canal deles, e aproximou Seu Joaquim, que aceita pagar na entrega. Também trouxe a primeira reação do concorrente nacional (frete relâmpago e cupom).",
+          "Rodada 3 (atendimento por WhatsApp): foi a virada mais positiva. Reduziu a barreira para lojistas sem sistema, porque o WhatsApp já é o canal deles, e aproximou Seu Joaquim, que aceita pagar na entrega. Também trouxe a primeira reação do concorrente nacional (frete relâmpago e cupom).",
           "Rodada 4 (API em tempo real, sem desconto, entrega flexível): destravou o lojista organizado (Rafael propõe piloto com 200 SKUs) e convenceu Thiago. Carla e Lucas passaram a depender do teste prático. O nó restante é o lojista sem sistema, que a API não resolve.",
           "Padrão geral: as posições mudaram de cética para condicionalmente favorável, mas pouca coisa virou ação concreta. Quase todos pedem documentação, números ou regras antes de agir."
         ]
@@ -365,7 +365,7 @@
         "titulo": "4) Pontos de inflexão e efeito dos eventos injetados",
         "paragrafos": [
           "Choque tributário: elevou a exigência de gratuidade e adiou a monetização. Efeito negativo na disposição de pagar, positivo no discurso de apoio ao comércio local.",
-          "Agente de WhatsApp: principal ponto de inflexão para adesão de pequenos lojistas e para consumidores como Seu Joaquim. Efeito colateral: acirrou a questão da ordem das respostas e acionou o concorrente nacional.",
+          "Atendimento por WhatsApp: principal ponto de inflexão para adesão de pequenos lojistas e para consumidores como Seu Joaquim. Efeito colateral: acirrou a questão da ordem das respostas e acionou o concorrente nacional.",
           "API em tempo real: ponto de inflexão para a confiança. Muda o risco de item indisponível para lojas integradas, mas cria dois grupos (com e sem sistema), e a plataforma precisa decidir se premia os integrados na ordenação, o que pode desagradar à entidade de classe e aos pequenos.",
           "Questões abertas após a rodada 4: tratamento de falha se a API cair, conciliação do pagamento na entrega, quem paga a corrida quando o pagamento é no ato, e publicação de métricas."
         ]
@@ -390,13 +390,13 @@
       {
         "titulo": "7) Experimento inicial de baixo custo",
         "paragrafos": [
-          "Escolher uma ou duas categorias (por exemplo, material de construção e eletrônicos ou itens de uso urgente) e um conjunto pequeno de lojas, incluindo Rafael e Thiago. Operar por 4 a 6 semanas, com agente de WhatsApp, estoque sincronizado onde houver API e confirmação manual nas demais. Publicar métricas: lojas ativas, buscas, proporção de buscas com item disponível, conversão, recompra e erros de estoque. Definir critérios de sucesso antes (por exemplo, alta taxa de disponibilidade e volume mínimo de corridas) e só então testar destaque pago. Combinar com Diego um piso e um volume-piloto para validar a entrega."
+          "Escolher uma ou duas categorias (por exemplo, material de construção e eletrônicos ou itens de uso urgente) e um conjunto pequeno de lojas, incluindo Rafael e Thiago. Operar por 4 a 6 semanas, com atendimento por WhatsApp, estoque sincronizado onde houver API e confirmação manual nas demais. Publicar métricas: lojas ativas, buscas, proporção de buscas com item disponível, conversão, recompra e erros de estoque. Definir critérios de sucesso antes (por exemplo, alta taxa de disponibilidade e volume mínimo de corridas) e só então testar destaque pago. Combinar com Diego um piso e um volume-piloto para validar a entrega."
         ]
       },
       {
         "titulo": "8) Limitações (do próprio relatório)",
         "paragrafos": [
-          "Isto é uma simulação, não uma previsão estatística. Os personagens tendem a convergir para discursos coerentes e educados; reações reais podem ser mais erráticas, mais negativas ou simplesmente de silêncio. Não há dados de mercado, de volume de buscas, de preço ou de custo de aquisição. As probabilidades acima são qualitativas. A simulação cobriu 4 rodadas, não 12 meses, e os eventos injetados (choque tributário, agente de WhatsApp, API) moldaram a trajetória. A reação do concorrente nacional foi pouco explorada, e a monetização não foi testada de fato; o que aparece como preferência dos lojistas (destaque pago transparente) é hipótese a validar no mercado real.",
+          "Isto é uma simulação, não uma previsão estatística. Os personagens tendem a convergir para discursos coerentes e educados; reações reais podem ser mais erráticas, mais negativas ou simplesmente de silêncio. Não há dados de mercado, de volume de buscas, de preço ou de custo de aquisição. As probabilidades acima são qualitativas. A simulação cobriu 4 rodadas, não 12 meses, e os eventos injetados (choque tributário, atendimento por WhatsApp, API) moldaram a trajetória. A reação do concorrente nacional foi pouco explorada, e a monetização não foi testada de fato; o que aparece como preferência dos lojistas (destaque pago transparente) é hipótese a validar no mercado real.",
           "Observação da simulação versus hipótese a validar: é observação que todos pedem gratuidade inicial, regras claras e estoque confiável. É hipótese que o destaque pago funcione, que lojas sem sistema mantenham o estoque via WhatsApp e que consumidores aceitem preços locais mais altos em troca de retirada rápida."
         ]
       }
